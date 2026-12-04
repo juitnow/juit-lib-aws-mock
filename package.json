@@ -1,6 +1,6 @@
 {
   "name": "@juit/lib-aws-mock",
-  "version": "1.2.168",
+  "version": "1.2.169",
   "description": "Easy Mocking for AWS SDK v3",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
@@ -29,7 +29,7 @@
     "@smithy/types": "^4.20.0"
   },
   "devDependencies": {
-    "@aws-sdk/client-sts": "^3.1178.0",
+    "@aws-sdk/client-sts": "^3.1184.0",
     "@plugjs/build": "^0.7.18"
   },
   "author": "Juit Developers <developers@juit.com>",
